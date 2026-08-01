@@ -67,7 +67,6 @@ with st.form("score_form", clear_on_submit=True):
         st.success("✅ 成績紀錄已成功儲存！")
         st.rerun()
 
----
 
 # 歷史紀錄區塊
 st.subheader("📋 歷史成績紀錄")
